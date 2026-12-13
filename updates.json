@@ -3,9 +3,9 @@
     "companion@personaltube.local": {
       "updates": [
         {
-          "version": "1.1.0",
-          "update_link": "https://raw.githubusercontent.com/sudokitten0/personal-tube-firefox-updates/main/PersonalTube-Firefox-1.1.0.xpi",
-          "update_hash": "sha256:b2a5433390b105968f7d9a8ac41bb3c860090f6ea1e9d677d84db5186b42af9d",
+          "version": "1.2.0",
+          "update_link": "https://raw.githubusercontent.com/sudokitten0/personal-tube-firefox-updates/main/PersonalTube-Firefox-1.2.0.xpi",
+          "update_hash": "sha256:745a58619618f8ed6480ef529c1de80266fa475ce0f94da56ff53031fb6f28e1",
           "applications": {
             "gecko": {
               "strict_min_version": "142.0"
